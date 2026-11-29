@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:43:47.641Z",
+  "generatedAt": "2026-11-29T07:37:45.405Z",
   "profile": {
     "publicRepos": 236,
     "followers": 210,
@@ -11,14 +11,13 @@
   "docker": {
     "images": 95,
     "stars": 40,
-    "pulls": 2443242
+    "pulls": 2443854
   },
   "israelRank": {
     "rank": 58,
     "total": 767
   },
   "weeks": [
-    0,
     2,
     23,
     7,
@@ -70,7 +69,8 @@
     118,
     46,
     46,
-    381
+    381,
+    0
   ],
   "featured": [
     {
