@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-01T05:51:18.509Z",
+  "generatedAt": "2026-12-02T02:52:02.401Z",
   "profile": {
     "publicRepos": 237,
     "followers": 210,
     "totalStars": 1237,
     "contributionsLastYear": 5277,
-    "currentStreak": 7,
+    "currentStreak": 0,
     "longestStreak": 22
   },
   "docker": {
     "images": 95,
     "stars": 40,
-    "pulls": 2446781
+    "pulls": 2447954
   },
   "israelRank": {
     "rank": 58,
@@ -82,7 +82,7 @@
         "Docker"
       ],
       "stars": 327,
-      "pushedAt": "2026-11-10T22:20:48Z"
+      "pushedAt": "2026-12-01T06:22:47Z"
     },
     {
       "name": "green-api-custom-notifier",
