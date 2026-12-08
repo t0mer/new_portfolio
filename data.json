@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T04:27:17.793Z",
+  "generatedAt": "2026-12-08T18:40:43.456Z",
   "profile": {
     "publicRepos": 239,
     "followers": 213,
-    "totalStars": 1243,
+    "totalStars": 1241,
     "contributionsLastYear": 5389,
     "currentStreak": 3,
     "longestStreak": 22
@@ -11,7 +11,7 @@
   "docker": {
     "images": 95,
     "stars": 40,
-    "pulls": 2461948
+    "pulls": 2462575
   },
   "israelRank": {
     "rank": 58,
@@ -103,7 +103,7 @@
         "Python",
         "Flask"
       ],
-      "stars": 77,
+      "stars": 75,
       "pushedAt": "2026-09-29T08:59:26Z"
     },
     {
