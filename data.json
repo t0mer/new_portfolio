@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-15T12:03:41.475Z",
+  "generatedAt": "2026-12-16T05:59:08.007Z",
   "profile": {
     "publicRepos": 240,
     "followers": 214,
-    "totalStars": 1247,
-    "contributionsLastYear": 5344,
-    "currentStreak": 2,
+    "totalStars": 1249,
+    "contributionsLastYear": 5409,
+    "currentStreak": 3,
     "longestStreak": 22
   },
   "docker": {
     "images": 96,
     "stars": 40,
-    "pulls": 2475192
+    "pulls": 2475918
   },
   "israelRank": {
     "rank": 58,
@@ -70,7 +70,7 @@
     381,
     117,
     49,
-    33
+    98
   ],
   "featured": [
     {
